@@ -8,10 +8,10 @@ This assignment builds upon the Week 9 interface prototype by identifying design
 
 The Artifact folder contains the completed client packet and updated system design.
 
-- [Client Packet — Word](Artifact/Fuentes_Desiree_CIT140_Design_Review.docx)
-- [Client Packet — PDF](Artifact/Fuentes_Desiree_CIT140_Design_Review.pdf)
-- [Marked Design — Draw.io](Artifact/The_Obsidian_Protocol_Marked_Design.drawio)
-- [Marked Design — PDF](Artifact/The_Obsidian_Protocol_Marked_Design.pdf)
+- [Client Packet — Word] Artifact/Fuentes_Desiree_CIT140_Design_Review.docx
+- [Client Packet — PDF] Artifact/Fuentes_Desiree_CIT140_Design_Review.pdf
+- [Marked Design — Draw.io] Artifact/The_Obsidian_Protocol_Marked_Design.drawio 
+- [Marked Design — PDF] Artifact/The_Obsidian_Protocol_Marked_Design.pdf
 
 ## Completed Work
 
@@ -24,3 +24,4 @@ The Artifact folder contains the completed client packet and updated system desi
 ## Receipt
 
 The Receipt folder contains the Week 10–11 Mission Receipt.
+Note: Any folders that has "raw" must be opened and downloaded to view
